@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WoldFlag</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🌍</span>
+      <span class="brand-title">WoldFlag</span>
+    </div>
+    <nav class="lang">
+      <button class="lang-btn" data-lang="fr">FR</button>
+      <button class="lang-btn" data-lang="de">DE</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+    </nav>
+  </header>
+
+  <main class="container" id="app" aria-live="polite">
+    <section class="view" id="view-access" hidden>
+      <h1 data-i18n="access_title">Bienvenue sur WoldFlag</h1>
+      <p class="muted" data-i18n="access_text">Clique sur “Entrer” pour accéder au site.</p>
+      <button class="primary" id="btn-enter" data-i18n="enter">Entrer</button>
+    </section>
+
+    <section class="view" id="view-home" hidden>
+      <h1 data-i18n="home_title">Choisis un mode</h1>
+      <div class="grid">
+        <article class="card">
+          <h2 data-i18n="learn_title">Apprendre</h2>
+          <p class="muted" data-i18n="learn_desc">Tous les pays, sans timer, ordre aléatoire.</p>
+          <button class="primary" id="go-learn" data-i18n="start">Commencer</button>
+        </article>
+        <article class="card">
+          <h2 data-i18n="quiz_title">Quiz</h2>
+          <p class="muted" data-i18n="quiz_desc">100 pays aléatoires en 15 minutes avec timer.</p>
+          <button class="primary" id="go-quiz" data-i18n="start">Commencer</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="view" id="view-learn" hidden>
+      <div class="bar">
+        <button class="ghost" id="back-home-1" data-i18n="back">← Retour</button>
+        <div class="pill" id="learn-progress">0/0</div>
+      </div>
+      <div class="flag-wrap"><img id="learn-flag" class="flag" alt="" /></div>
+      <div class="qa">
+        <label class="label" for="learn-input" data-i18n="type_country">Écris le pays :</label>
+        <div class="row">
+          <input id="learn-input" class="input" autocomplete="off" spellcheck="false" />
+          <button class="primary" id="learn-check" data-i18n="check">Vérifier</button>
+        </div>
+        <div id="learn-feedback" class="feedback"></div>
+        <button class="primary" id="learn-next" data-i18n="next" disabled>Suivant</button>
+      </div>
+      <section class="results" id="learn-results" hidden>
+        <h2 data-i18n="results">Résultats</h2>
+        <p id="learn-score"></p>
+        <button class="primary" id="learn-restart" data-i18n="restart">Recommencer</button>
+      </section>
+    </section>
+
+    <section class="view" id="view-quiz" hidden>
+      <div class="bar">
+        <button class="ghost" id="back-home-2" data-i18n="back">← Retour</button>
+        <div class="pill" id="quiz-timer">15:00</div>
+        <div class="pill" id="quiz-progress">0/100</div>
+      </div>
+      <div class="flag-wrap"><img id="quiz-flag" class="flag" alt="" /></div>
+      <div class="qa">
+        <label class="label" for="quiz-input" data-i18n="type_country">Écris le pays :</label>
+        <div class="row">
+          <input id="quiz-input" class="input" autocomplete="off" spellcheck="false" />
+          <button class="primary" id="quiz-check" data-i18n="check">Vérifier</button>
+        </div>
+        <div id="quiz-feedback" class="feedback"></div>
+        <button class="primary" id="quiz-next" data-i18n="next" disabled>Suivant</button>
+      </div>
+      <section class="results" id="quiz-results" hidden>
+        <h2 data-i18n="results">Résultats</h2>
+        <p id="quiz-score"></p>
+        <button class="primary" id="quiz-restart" data-i18n="restart">Recommencer</button>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer"><span class="muted">WoldFlag • GitHub Pages</span></footer>
+
+  <script src="i18n.js"></script>
+  <script src="utils.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

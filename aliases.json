@@ -1,0 +1,117 @@
+{
+  "US": {
+    "en": [
+      "usa",
+      "u.s.a",
+      "united states",
+      "united states of america"
+    ],
+    "fr": [
+      "usa",
+      "etats unis",
+      "états unis",
+      "états-unis",
+      "etats-unis"
+    ],
+    "de": [
+      "usa",
+      "vereinigte staaten",
+      "vereinigte staaten von amerika"
+    ]
+  },
+  "GB": {
+    "en": [
+      "uk",
+      "u.k",
+      "great britain",
+      "britain",
+      "united kingdom"
+    ],
+    "fr": [
+      "royaume-uni",
+      "royaume uni",
+      "grande-bretagne"
+    ],
+    "de": [
+      "vereinigtes königreich",
+      "grossbritannien",
+      "großbritannien",
+      "uk"
+    ]
+  },
+  "RU": {
+    "en": [
+      "russia",
+      "russian federation"
+    ],
+    "fr": [
+      "russie",
+      "fédération de russie",
+      "federation de russie"
+    ],
+    "de": [
+      "russland",
+      "russische föderation",
+      "russische foederation"
+    ]
+  },
+  "KR": {
+    "en": [
+      "south korea",
+      "republic of korea"
+    ],
+    "fr": [
+      "corée du sud",
+      "coree du sud"
+    ],
+    "de": [
+      "südkorea",
+      "suedkorea"
+    ]
+  },
+  "KP": {
+    "en": [
+      "north korea",
+      "dprk"
+    ],
+    "fr": [
+      "corée du nord",
+      "coree du nord"
+    ],
+    "de": [
+      "nordkorea"
+    ]
+  },
+  "CI": {
+    "en": [
+      "cote divoire",
+      "cote d ivoire",
+      "cote d'ivoire"
+    ],
+    "fr": [
+      "côte d'ivoire",
+      "cote d'ivoire",
+      "cote divoire"
+    ],
+    "de": [
+      "elfenbeinküste",
+      "elfenbeinkueste"
+    ]
+  },
+  "CZ": {
+    "en": [
+      "czech republic",
+      "czechia"
+    ],
+    "fr": [
+      "tchéquie",
+      "tchequie",
+      "république tchèque",
+      "republique tcheque"
+    ],
+    "de": [
+      "tschechien",
+      "tschechische republik"
+    ]
+  }
+}
